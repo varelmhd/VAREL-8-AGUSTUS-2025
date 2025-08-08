@@ -1,0 +1,136 @@
+<html>
+
+<head>
+    <title>login</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #00bfff;
+            margin: 0;
+            padding: 0;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+        }
+        .login-container {
+            background-color: white;
+            padding: 30px;
+            border-radius: 8px;
+            box-shadow: 0 4px 8px rgba(0, 0, 0,.1);
+            width:300px;
+            text-align: center;
+        }
+        
+        h1 {
+            color: #333;
+            margin-bottom: 20px;
+        }
+        
+        input {
+            width: 100%;
+            paldding: 10px;
+            margin: 10px 0;
+            border-radius: 5px;
+            box-sizing: border-box;
+        }
+        
+        button {
+            width: 100%;
+            paldding: 10px;
+            background-color: #ccc;
+            box-sizing: border-box;
+        }
+        
+        button {
+            width: 100%;
+            padding: 10px;
+            background-color: #4CAF50;
+            color: white;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+        }
+        
+        button:hover {
+            background-color: black;
+        }
+    </style>
+    <body>
+      <div class="login-container">
+          <h1>login</h1>
+          <from>
+              <input type="text" placeholder="Masukkan Username" required />
+              <input type="password" placeholder="Masukkan Password" required />
+              <button type="submit">login</button>
+              <p>Belum punya akun? <a href="#">Daftar akun</a></p>
+            </from>
+        </div>
+        
+</body>
+</html>
+        <div class="login-container hidden" id="welcome box"
+            <h2></h2>selamat datang</h2>
+            <p id="welcomeuser"></p>
+            <button onclick="logout()">logout</button>
+        </div>
+        
+        <script>
+            const user = "kepin"
+            const pass = "123"
+            
+            if (localStorage.getItem("LoginUser")) {
+                showWelcome(localStoage.getItem("loginUser"));
+            function login() {
+                const uname = document.getElementById("username").value.trim();
+                const pwd = document.getElementById("password").value.trim();
+                const errorMsg = document.getElementById9("errorMsG");
+                
+                if (!uname || !pwd) {
+                    errorMsg.textContent = "Username dan password wajib diisi."
+                    errorMsg.classList.remove("hidden");
+                    return
+                }
+                
+                if(uname===user&&pwd===pass){
+                    localStoage.setltem("loginUser",(uname);
+                    showWelcome(uname);
+                } else {
+                  errorMsg.textContrnt = "Username atau password salah.";
+                  errorMsg.classList.remove("hidden");
+                }
+            }
+            function logout(){
+                localStorage.removeltem("loginUser");
+                document.getElementByld("loginBox").classList.remove("hidden");
+                document.getElementByld("welcomeBox").classList.add("hidden");
+                document.getElementByld("errorMsg").classList.add("hidden");
+                document.getElementByld("username").value="";
+                document.getElementByld("password").value="";
+            }
+            function logout()}
+             localStorage.removeltem("loginUser"):
+             document.getElementByld("loginBox").classList.remove("hidden");
+             document.getElementByld("welcomeBox").classList.add("hidden");
+             document.getElementByld("errorMsg").classList.add("hidden");
+             document.getElementByld("username").value="";
+             document.getElementByld("password").value="";
+            }
+            
+            function showWelcome(name)
+              document.getElementByld("loginBox").classList.add("hidden");
+              document.getElementByld("welcomeBox").classList.remove("hidden");
+              document.getElementByld("welcomeuser").textContent=`Halo, &{name}`;
+              
+              
+              
+              
+              
+              
+              }
+              </script>
+              
+              </body>
+              <html/>
+            
+        
